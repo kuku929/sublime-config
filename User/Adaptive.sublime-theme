@@ -1,0 +1,13 @@
+// Documentation at https://www.sublimetext.com/docs/themes.html
+{
+	"variables":
+	{
+		"dark_bg": "color(var(--background) blend(white 85%))",
+		"medium_dark_bg": "color(var(--background) blend(white 95%))",
+		"medium_bg": "color(var(--background) blend(black 80%))",
+		"light_bg": "color(var(--background) blend(black 90%))",
+	},
+	"rules":
+	[
+	]
+}

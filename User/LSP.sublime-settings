@@ -1,0 +1,31 @@
+// Settings in here override those in "LSP/LSP.sublime-settings"
+{
+	"show_code_actions": "bulb",
+	"semantic_highlighting": false,
+
+	"show_diagnostics_in_hover": false,
+	"show_code_actions_in_hover": false,
+	"show_symbol_action_links": false,
+
+	"document_highlight_style": "none",
+	"hover_highlight_style": "none",
+	"show_multiline_document_highlights": false,
+	"link_highlight_style": "none",
+	"show_references_in_quick_panel": false,
+	"show_diagnostics_severity_level": 0,
+	"inhibit_word_completions": false,
+	"show_diagnostics_panel_on_save": 1,
+	"diagnostics_delay_ms": 100, 
+
+	"default_clients": {
+		"ocaml": {
+			"command": [
+				"ocamllsp"
+			],
+			"selector": "source.reason | source.ocaml",
+			"env": {
+				"PATH": "/home/krutarth/.opam/default/bin/"
+			}
+		}
+	}
+}

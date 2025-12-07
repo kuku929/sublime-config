@@ -1,0 +1,11 @@
+{
+    "scope": "text.tex.latex meta.environment.math",
+    "completions": [
+        {
+            "trigger": "deg",
+            "annotation": "\\deg()",
+            "contents": "\\deg($1)$0",
+            "kind": "snippet",
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+// Settings in here override those in "LSP-clangd/LSP-clangd.sublime-settings"
+{
+	"enabled": true,
+	"initializationOptions": {
+		"custom_command":[                        
+			"--style={BasedOnStyle: Microsoft, ColumnLimit: 100}",
+			"-",
+            "--assume-filename={buffer_path}",
+	        "--function-arg-placeholders=0",
+		],
+		"completion": {"enable": true,},
+	},
+	"disabled_capabilities": {
+		// "completionProvider": true,
+	    // "signatureHelpProvider": {
+	    //     "triggerCharacters": true,
+	    //     "retriggerCharacters": true
+		// }
+	},
+}

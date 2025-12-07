@@ -1,0 +1,5 @@
+[
+    { "command": "move_to", "args": {"to": "bol"} },
+    { "command": "insert", "args": {"characters": "\n"} },
+    { "command": "move", "args": {"by": "lines", "forward": false} }
+]

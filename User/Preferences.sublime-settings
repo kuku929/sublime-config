@@ -1,0 +1,85 @@
+{
+	"font_size": 18,
+	"save_on_focus_lost": true,
+
+	"theme": "Adaptive.sublime-theme",
+	"color_scheme": "Kanagawa.sublime-color-scheme",
+	"ignored_packages":
+	[
+		// "Vintage",
+		/*"Terminal",*/
+		/*"Origami",*/
+		/*"Terminus",*/
+		/*"OverrideAudit",*/
+		/*"C++ Snippets",*/
+		/*"LSP-pyright",*/
+		/*"SideBarEnhancements",*/
+		/*"SideBarEnhancements",*/
+		/*"SublimeLinter",*/
+		/*"SublimeLinter-cpplint",*/
+		/*"SublimeLinter-pylint",*/
+		/*"Jedi - Python autocompletion",*/
+		/*"Jedi - Python autocompletion",*/
+		/*"LSP-json",*/
+		/*"SublimeLinter-pylint",*/
+		/*"SublimeLinter-cpplint",*/
+		/*"SublimeLinter",*/
+		/*"OverrideAudit",*/
+/*"LaTeXTools",*/
+/*"LaTeXTools",*/
+/*"LSP-pyright",*/
+/*"Clang Format",*/
+/*"LSP-clangd",*/
+/*"RISC-V Assembly Syntax",*/
+/*"LaTeXTools",*/
+/*"CMake",*/
+/*"LaTeXTools",*/
+/*"LSP-clangd",*/
+/*"CMake",*/
+/*"LSP-pyright",*/
+/*"OverrideAudit",*/
+/*"LSP",*/
+/*"LaTeXTools",*/
+/*"LaTeXTools",*/
+/*"LSP-pyright",*/
+/*"Kotlin",*/
+/*"LSP-clangd",*/
+	],
+	// to enable ctrl + [ 
+	"font_face": "Source Code Pro",
+	"index_files": true,
+	"goto_anything_exclude_gitignore": true,
+	"relative_line_numbers": true,
+	"reveal_menu": false,
+	"caret_style": "solid",
+
+	"vintage_ctrl_keys": true,
+	"vintage_use_clipboard": true,
+	"tab_completion": true,
+	"auto_complete": false,
+	"auto_complete_commit_on_tab": true,
+	"auto_complete_with_fields": false,
+	"auto_complete_use_index": true,
+	"auto_complete_delay": 0,
+	"auto_complete_include_snippets_when_typing": false,
+	"auto_complete_triggers":
+	[
+		{
+			"characters": "<",
+			"selector": "text.html, text.xml",
+		},
+		{
+			"rhs_empty": true,
+			"selector": "punctuation.accessor",
+		},
+		{
+			"characters": ".",
+			"selector": "text.tex.latex",
+		},		
+		{
+			"characters": "\\",
+			"selector": "text.tex.latex",
+		},
+	],
+	"auto_complete_preserve_order": "none",
+}

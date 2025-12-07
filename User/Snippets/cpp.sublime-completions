@@ -1,0 +1,11 @@
+{
+	"scope": "source.c++",
+	"completions":
+	[
+        {
+            "trigger": "loop",
+            "contents": "cstdlib",
+	        "kind": ["snippet", "s", "test"]
+        }
+	]
+}

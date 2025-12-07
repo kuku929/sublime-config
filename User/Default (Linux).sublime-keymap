@@ -1,0 +1,151 @@
+[
+    // { "keys": ["alt+f", "ctrl+alt+up"], "command": "create_pane_with_file", "args": {"direction": "up"} },
+    // { "keys": ["alt+f", "ctrl+alt+right"], "command": "create_pane_with_file", "args": {"direction": "right"} },
+    // { "keys": ["alt+f", "ctrl+alt+down"], "command": "create_pane_with_file", "args": {"direction": "down"} },
+    // { "keys": ["alt+f", "ctrl+alt+left"], "command": "create_pane_with_file", "args": {"direction": "left"} },
+    // removing this because of false registers
+    // { "keys": ["alt+f", "alt+k"], "command": "clone_file_to_pane", "args": {"direction": "up"} },
+    // { "keys": ["alt+f", "alt+l"], "command": "clone_file_to_pane", "args": {"direction": "right"} },
+    // { "keys": ["alt+f", "alt+j"], "command": "clone_file_to_pane", "args": {"direction": "down"} },
+    // { "keys": ["alt+f", "alt+h"], "command": "clone_file_to_pane", "args": {"direction": "left"} },
+    // You can also create the pane automatically with the following command (insert empty parameters):
+    // { "keys": [], "command": "create_pane_with_cloned_file", "args": {"direction": ""} }
+    // { "keys": ["alt+f", "k"], "command": "create_pane", "args": {"direction": "up"} },
+    // { "keys": ["alt+f", "l"], "command": "create_pane", "args": {"direction": "right"} },
+    // { "keys": ["alt+f", "j"], "command": "create_pane", "args": {"direction": "down"} },
+    // { "keys": ["alt+f", "h"], "command": "create_pane", "args": {"direction": "left"} },
+    // You can also add  "give_focus": true to automatically focus on the new pane as follows:
+    // { "keys": [], "command": "create_pane", "args": {"direction": "", "give_focus": true} }
+    // {
+    //     "keys": ["primary+alt+space"],
+    //     "command": "lsp_signature_help_show",
+    //     "context": [{"key": "lsp.signature_help_available"}]
+    // },
+    // {
+    //     "keys": ["primary+shift+space"],
+    //     "command": "lsp_hover",
+    //     "context": [
+    //         {
+    //             "key": "lsp.session_with_capability", 
+    //             "operand": "hoverProvider"
+    //         }
+    //     ]
+    // },
+    // -- LSP and autocomplete --
+	{ "keys": ["shift+enter"], "command": "commit_completion", 
+		"context": [{ "key": "auto_complete_visible" }]
+	},
+    { "keys": ["ctrl+alt+space"], 
+        "command": "smart_help",
+        "context": [
+            {
+                "key": "lsp.signature_help_available",
+            },
+            {
+                "key": "lsp.session_with_capability", 
+                "operand": "hoverProvider"
+            },
+            { "key": "auto_complete_visible", "operand": false },
+            { "key": "selection_empty", "operator": "equal", "operand": true, "match_all": true },
+            { "key": "setting.tab_completion", "operator": "equal", "operand": true },
+            { "key": "preceding_text", "operator": "regex_match", "operand": ".*\\w", "match_all": true },
+        ]
+    },
+    { "keys": ["ctrl+tab"], "command": "auto_complete" },
+    { "keys": ["ctrl+tab"], "command": "hide_auto_complete", "context":
+        [
+            { "key": "auto_complete_visible", "operator": "equal", "operand": true }
+        ]
+    },
+    {
+        "keys": ["ctrl+r"],
+        "command": "lsp_document_symbols",
+        "context": [
+            {
+                "key": "lsp.session_with_capability",
+                "operator": "equal",
+                "operand": "documentSymbolProvider"
+            },
+        ]
+    },
+
+    { 
+        "keys": ["alt+o"], 
+        "command": "show_overlay", 
+        "args": {"overlay": "goto", "show_files": true} 
+    },
+    {
+        "keys": ["ctrl+o"],
+        "command": "jump_back",
+        "context": [
+            { "key": "setting.vintage_ctrl_keys", "operator": "equal", "operand": true }
+        ]
+    },
+    {
+        "keys": ["ctrl+i"],
+        "command": "jump_forward",
+        "context": [
+            { "key": "setting.vintage_ctrl_keys", "operator": "equal", "operand": true }
+        ]
+    },
+
+    // -- Window Management --
+    { "keys": ["alt+f", "k"], "command": "travel_to_pane", "args": {"direction": "up"} },
+    { "keys": ["alt+f", "l"], "command": "travel_to_pane", "args": {"direction": "right"} },
+    { "keys": ["alt+f", "j"], "command": "travel_to_pane", "args": {"direction": "down"} },
+    { "keys": ["alt+f", "h"], "command": "travel_to_pane", "args": {"direction": "left"} },
+    { "keys": ["alt+shift+k"], "command": "carry_file_to_pane", "args": {"direction": "up"} },
+    { "keys": ["alt+shift+l"], "command": "carry_file_to_pane", "args": {"direction": "right"} },
+    { "keys": ["alt+f", "alt+k"], "command": "destroy_pane", "args": {"direction": "up"} },
+    { "keys": ["alt+f", "alt+l"], "command": "destroy_pane", "args": {"direction": "right"} },
+    { "keys": ["alt+f", "alt+j"], "command": "destroy_pane", "args": {"direction": "down"} },
+    { "keys": ["alt+f", "alt+h"], "command": "destroy_pane", "args": {"direction": "left"} },
+    { "keys": ["alt+f", "x"], "command": "destroy_pane", "args": {"direction": "self"} },
+    { "keys": ["alt+l"], "command": "next_view" },
+    { "keys": ["alt+h"], "command": "prev_view" },
+    { "keys": ["alt+f", "f"], "command": "toggle_side_bar" },
+    { "keys": ["ctrl+alt+o"], "command": "prompt_select_workspace" },
+    { "keys": ["ctrl+shift+c"], "command": "cancel_build" },
+    { "keys": ["alt+w"], "command": "close_file" },
+
+    // --- Insert mode style movement ---
+    { "keys": ["ctrl+e"], "command": "move_to", "args": {"to": "hardeol"} },
+    { "keys": ["ctrl+q"], "command": "move_to", "args": {"to": "bol"} },
+    { "keys": ["ctrl+shift+q"], "command": "move_to", "args": {"to": "hardbol", "extend": true} },
+    { "keys": ["ctrl+shift+e"], "command": "move_to", "args": {"to": "hardeol", "extend": true} },
+
+    { "keys": ["ctrl+d"], "command": "run_macro_file", "args": {"file": "res://Packages/Default/Add Line.sublime-macro"} },
+    { "keys": ["ctrl+w"], "command": "run_macro_file", "args": {"file": "Packages/User/insert_line_before.sublime-macro"} },
+
+    // --- Word-part movement ---
+    { "keys": ["ctrl+i"], "command": "move", "args": {"by": "subwords", "forward": false} },
+    { "keys": ["ctrl+g"], "command": "find_under_expand" },
+    { "keys": ["ctrl+shift+i"], "command": "move", "args": {"by": "subwords", "forward": false, "extend": true} },
+    { "keys": ["ctrl+;"], "command": "move", "args": {"by": "subwords", "forward": true} },
+    { "keys": ["ctrl+shift+;"], "command": "move", "args": {"by": "subwords", "forward": true, "extend": true} },
+
+    // --- Symbol / navigation ---
+    { "keys": ["alt+r"], "command": "show_overlay", "args": {"overlay": "goto", "text": "@"} },
+    {
+    "keys": ["g", "d"],
+    "command": "lsp_symbol_definition",
+    "context": [
+        { "key": "setting.command_mode", "operator": "equal", "operand": true }
+    ]
+    },
+
+    // --- Misc ---
+    // To add a full stop in the display math
+    {
+        "keys": ["["],
+        "command": "insert_snippet", "args": {"contents": "[\n\t$0\n.\\\\]"},
+        "context": [
+            { "key": "setting.auto_match_enabled" },
+            { "key": "latextools.setting.auto_match_escaped_brackets" },
+            { "key": "selection_empty", "match_all": true },
+            { "key": "selector", "operand": "text.tex.latex", "match_all": true },
+            { "key": "preceding_text", "operator": "regex_contains", "operand": "(?:^|[^\\\\])(\\\\{2})*\\\\$", "match_all": true },
+            { "key": "following_text", "operator": "regex_contains", "operand": "^(?:\\s|\\)|\\]|\\}|\\\\|\\$|$)", "match_all": true },
+        ]
+    },
+]

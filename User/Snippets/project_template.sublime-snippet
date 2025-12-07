@@ -1,0 +1,24 @@
+<snippet>
+	<content><![CDATA[
+{
+    "folders": [
+        {"path": "."}$1
+    ],
+    "settings":
+    {
+        "tab_size": 4
+    },
+    "build_systems":
+    [
+        {
+            "name": "", 
+            "shell_cmd": "",$2
+        }
+    ]
+}
+]]></content>
+	<!-- Optional: Set a tabTrigger to define how to trigger the snippet -->
+	<tabTrigger>projectime</tabTrigger>
+	<!-- Optional: Set a scope to limit where the snippet will trigger -->
+	<!-- <scope>source.python</scope> -->
+</snippet>
