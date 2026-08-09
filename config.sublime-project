@@ -1,0 +1,27 @@
+{
+    "folders": [
+        {"path": "."},
+        {"path": "User", "name": "User"},
+        {"path": "User/Snippets", "name": "Snippets"}
+    ],
+
+    "settings":
+    {
+        "tab_size": 4,
+        "LSP": {
+            "LSP-pyright": {
+                "settings": {
+                    "python.analysis.extraPaths": ["/opt/sublime_text/Lib/python38"]
+                }
+            }
+        }
+    },
+
+    "build_systems":
+    [
+        {
+            "name": "", 
+            "shell_cmd": "",
+        }
+    ]
+}

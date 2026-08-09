@@ -123,6 +123,9 @@
     { "keys": ["ctrl+shift+i"], "command": "move", "args": {"by": "subwords", "forward": false, "extend": true} },
     { "keys": ["ctrl+;"], "command": "move", "args": {"by": "subwords", "forward": true} },
     { "keys": ["ctrl+shift+;"], "command": "move", "args": {"by": "subwords", "forward": true, "extend": true} },
+    // { "keys": ["ctrl+j"], "command": "move", "args": {"by": "lines", "forward": true} },
+    // { "keys": ["ctrl+k"], "command": "move", "args": {"by": "lines", "forward": false} },
+
 
     // --- Symbol / navigation ---
     { "keys": ["alt+r"], "command": "show_overlay", "args": {"overlay": "goto", "text": "@"} },

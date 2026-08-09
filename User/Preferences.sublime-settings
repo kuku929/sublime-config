@@ -1,5 +1,5 @@
 {
-	"font_size": 18,
+	"font_size": 15,
 	"save_on_focus_lost": true,
 
 	"theme": "Adaptive.sublime-theme",
@@ -25,25 +25,81 @@
 		/*"SublimeLinter-cpplint",*/
 		/*"SublimeLinter",*/
 		/*"OverrideAudit",*/
+		/*"LaTeXTools",*/
+		/*"LaTeXTools",*/
+		/*"LSP-pyright",*/
+		/*"Clang Format",*/
+		/*"LSP-clangd",*/
+		/*"RISC-V Assembly Syntax",*/
+		/*"LaTeXTools",*/
+		/*"CMake",*/
+		/*"LaTeXTools",*/
+		/*"LSP-clangd",*/
+		/*"CMake",*/
+		/*"LSP-pyright",*/
+		/*"OverrideAudit",*/
+		/*"LSP",*/
+		/*"LaTeXTools",*/
+		/*"LaTeXTools",*/
+		/*"LSP-pyright",*/
+		/*"Kotlin",*/
+		/*"LSP-clangd",*/
+		/*"One Dark Material - Theme",*/
 /*"LaTeXTools",*/
+/*"Visual Studio Code Plus Scheme",*/
+/*"Gruvbox Material Theme",*/
+/*"gruvbox",*/
+/*"LSP-pyright",*/
+/*"LSP",*/
+/*"LSP",*/
+/*"LSP-json",*/
+/*"CUDA C++",*/
+/*"JavaIME",*/
+/*"JavaIME",*/
+/*"Javatar",*/
+/*"Javatar",*/
+/*"LSP-jdtls",*/
+/*"Package Control",*/
+/*"LSP-json",*/
+/*"LSP",*/
+/*"LSP-clangd",*/
 /*"LaTeXTools",*/
 /*"LSP-pyright",*/
-/*"Clang Format",*/
-/*"LSP-clangd",*/
-/*"RISC-V Assembly Syntax",*/
-/*"LaTeXTools",*/
-/*"CMake",*/
-/*"LaTeXTools",*/
-/*"LSP-clangd",*/
-/*"CMake",*/
 /*"LSP-pyright",*/
-/*"OverrideAudit",*/
+/*"Markdown Extended",*/
+/*"MarkdownEditing",*/
+/*"Markdown Extended",*/
+/*"LSP-cspell",*/
+/*"LSP-jdtls",*/
+/*"LSP-jdtls",*/
+/*"Package Control",*/
+/*"LSP",*/
+/*"LSP-json",*/
+/*"LSP-clangd",*/
+/*"Package Control",*/
+/*"LSP-pyright",*/
+/*"MarkdownEditing",*/
+/*"LSP-pyright",*/
+/*"LSP",*/
+/*"Starlark",*/
+/*"LSP",*/
+/*"LSP-pyright",*/
+/*"LSP",*/
+/*"LSP-cspell",*/
+/*"LaTeXTools",*/
+/*"LaTeXTools",*/
+/*"LSP-json",*/
+/*"Package Control",*/
+/*"LSP-json",*/
+/*"Kotlin",*/
+/*"Claudette",*/
+/*"Claudette",*/
 /*"LSP",*/
 /*"LaTeXTools",*/
+/*"LSP",*/
+/*"LSP-gopls",*/
 /*"LaTeXTools",*/
-/*"LSP-pyright",*/
-/*"Kotlin",*/
-/*"LSP-clangd",*/
+/*"LSP-gopls",*/
 	],
 	// to enable ctrl + [ 
 	"font_face": "Source Code Pro",
@@ -52,8 +108,8 @@
 	"relative_line_numbers": true,
 	"reveal_menu": false,
 	"caret_style": "solid",
-
 	"vintage_ctrl_keys": true,
+	"draw_unicode_white_space": "selection",
 	"vintage_use_clipboard": true,
 	"tab_completion": true,
 	"auto_complete": false,

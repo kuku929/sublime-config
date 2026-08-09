@@ -1,0 +1,1065 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"Dra",
+				"DragonGray"
+			],
+			[
+				"Drago",
+				"DragonPurple"
+			],
+			[
+				"Dragon",
+				"DragonPurple"
+			],
+			[
+				"gathe",
+				"gather_completion_snippets"
+			],
+			[
+				"loa",
+				"loads"
+			],
+			[
+				"f",
+				"for\tFor Loop"
+			],
+			[
+				"Win",
+				"window_to_layout"
+			],
+			[
+				"Comm",
+				"CommandArgs"
+			],
+			[
+				"aut",
+				"is_auto_complete_visible"
+			],
+			[
+				"sublim",
+				"sublime_completions_snippets"
+			],
+			[
+				"desc",
+				"description"
+			],
+			[
+				"Compl",
+				"CompletionItem"
+			],
+			[
+				"compl",
+				"completions"
+			],
+			[
+				"snip",
+				"snippet_map"
+			],
+			[
+				"trigg",
+				"triggers"
+			],
+			[
+				"snipp",
+				"snippet_map"
+			],
+			[
+				"exec",
+				"\"executionEnvironments\""
+			],
+			[
+				"p",
+				"\"initializationOptions\""
+			],
+			[
+				"subl",
+				"sublime_plugin"
+			],
+			[
+				"for",
+				"for_"
+			],
+			[
+				"fo",
+				"for\tFor Loop"
+			],
+			[
+				"ifelse",
+				"ifelsepre\t#if … #else"
+			],
+			[
+				"d",
+				"do\tDo While Loop"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "User/Kanagawa.sublime-color-scheme",
+			"settings":
+			{
+				"buffer_size": 26648,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "User/Snippets/cp.sublime-snippet",
+			"settings":
+			{
+				"buffer_size": 2611,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+				[
+					4,
+					1,
+					"insert",
+					{
+						"characters": "//"
+					},
+					"AgAAAIUCAAAAAAAAhgIAAAAAAAAAAAAAhgIAAAAAAACHAgAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAhQIAAAAAAACFAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					5,
+					1,
+					"run_macro_file",
+					{
+						"file": "res://Packages/Default/Add Line.sublime-macro"
+					},
+					"AQAAABcDAAAAAAAAGAMAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAhwIAAAAAAACHAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					7,
+					1,
+					"",
+					null,
+					"AQAAABgDAAAAAAAAOQYAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAGAMAAAAAAAAYAwAAAAAAAAAAAAAAAPC/"
+				]
+			]
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				":w",
+				":w - Save"
+			],
+			[
+				"term",
+				"Terminal: Open"
+			],
+			[
+				"key",
+				"Preferences: Key Bindings"
+			],
+			[
+				"select",
+				"MarkdownEditing: Select Color scheme"
+			],
+			[
+				"sele",
+				"UI: Select Color Scheme"
+			],
+			[
+				"selec",
+				"MarkdownEditing: Select Color scheme"
+			],
+			[
+				"markdown",
+				"MarkdownEditing: Insert Task"
+			],
+			[
+				"color",
+				"UI: Select Color Scheme"
+			],
+			[
+				"remove",
+				"Package Control: Remove Package"
+			],
+			[
+				"install",
+				"Package Control: Install Package"
+			],
+			[
+				"markdow",
+				"Set Syntax: Markdown Extended"
+			],
+			[
+				":q",
+				"Set Syntax: SQL"
+			],
+			[
+				"prefer",
+				"Preferences: Settings"
+			],
+			[
+				"ter",
+				"Terminal: Open"
+			],
+			[
+				"setting",
+				"Preferences: Settings"
+			],
+			[
+				"ke",
+				"Preferences: Key Bindings"
+			],
+			[
+				"settings",
+				"Preferences: Settings"
+			],
+			[
+				"pyrigh",
+				"Preferences: LSP-pyright Settings"
+			],
+			[
+				"keybind",
+				"Preferences: LSP Key Bindings"
+			],
+			[
+				"LSP se",
+				"Preferences: LSP-clangd Settings"
+			],
+			[
+				"restart",
+				"LSP: Restart Server"
+			],
+			[
+				"lsp trou",
+				"LSP: Troubleshoot Server"
+			],
+			[
+				"pyright",
+				"Preferences: LSP-pyright Settings"
+			],
+			[
+				"LSP set",
+				"Preferences: LSP-pyright Settings"
+			],
+			[
+				"LSP enabl",
+				"LSP: Enable Language Server Globally"
+			],
+			[
+				"disable",
+				"LSP: Disable Language Server Globally"
+			],
+			[
+				"LSP",
+				"LSP: Troubleshoot Server"
+			],
+			[
+				"create pyrigh",
+				"LSP-pyright: Create Pyright Configuration File"
+			],
+			[
+				"restar",
+				"LSP: Restart Server"
+			],
+			[
+				"LSP sett",
+				"Preferences: LSP Settings"
+			],
+			[
+				"lsp sett",
+				"Preferences: LSP-pyright Settings"
+			],
+			[
+				"settnigs",
+				"Preferences: Settings"
+			],
+			[
+				"select color",
+				"UI: Select Color Scheme"
+			],
+			[
+				"custom",
+				"UI: Customize Color Scheme"
+			],
+			[
+				"packa",
+				"Preferences: Package Control Settings"
+			],
+			[
+				"pac",
+				"Package Control: List Packages"
+			],
+			[
+				"color ",
+				"UI: Select Color Scheme"
+			],
+			[
+				"new pack",
+				"Package Control: New Repository…"
+			],
+			[
+				"edit",
+				"Project: Edit Project"
+			],
+			[
+				"isntall",
+				"Package Control: Install Package"
+			],
+			[
+				"view pack",
+				"View Package File"
+			],
+			[
+				"cptime",
+				"cptime"
+			],
+			[
+				"build",
+				"Build: Cancel"
+			],
+			[
+				"termina",
+				"Terminal: Open"
+			],
+			[
+				"termin",
+				"Terminal: Open"
+			],
+			[
+				"cpite",
+				"cptime"
+			],
+			[
+				"cpitme",
+				"cptime"
+			],
+			[
+				"Origame ke",
+				"Preferences: Origami Key Bindings"
+			],
+			[
+				"origa",
+				"Preferences: Origami Settings"
+			],
+			[
+				"cancle",
+				"Build: Cancel"
+			],
+			[
+				"rename",
+				"File: Rename File"
+			],
+			[
+				"rena",
+				"File: Rename File"
+			],
+			[
+				"keybin",
+				"Preferences: Key Bindings"
+			],
+			[
+				"close term",
+				"Terminus: Close"
+			],
+			[
+				"open term",
+				"Terminus: Open Default Shell in Tab (View)"
+			],
+			[
+				"terminus O",
+				"Terminus: Open Default Shell in Panel"
+			],
+			[
+				"Install",
+				"Package Control: Install Package"
+			],
+			[
+				"origami setti",
+				"Preferences: Origami Settings"
+			],
+			[
+				"LSP key",
+				"Preferences: LSP Key Bindings"
+			],
+			[
+				"LSP settings",
+				"Preferences: LSP Settings"
+			],
+			[
+				"clangd",
+				"Preferences: LSP-clangd Settings"
+			],
+			[
+				"LSP clan",
+				"Preferences: LSP-clangd Settings"
+			],
+			[
+				"LSP ",
+				"Preferences: LSP Settings"
+			],
+			[
+				"cptim",
+				"cptime"
+			],
+			[
+				"CP T",
+				"Snippet: CP template"
+			],
+			[
+				"View ",
+				"View Package File"
+			],
+			[
+				"View",
+				"View Package File"
+			],
+			[
+				"INsert",
+				"InsertDate: Open README"
+			],
+			[
+				"Snippet: CP",
+				"Snippet: CP template"
+			],
+			[
+				"Snippet: ",
+				"Snippet: CP template"
+			],
+			[
+				"neo",
+				"Preferences: NeoVintageous Settings"
+			],
+			[
+				"Neo",
+				"Preferences: NeoVintageous Settings"
+			],
+			[
+				"Setting",
+				"Preferences: Settings"
+			],
+			[
+				"Truo",
+				"LSP: Troubleshoot Server"
+			],
+			[
+				"res",
+				"LSP: Restart Server"
+			],
+			[
+				"rest",
+				"LSP: Restart Server"
+			],
+			[
+				"LSP:",
+				"LSP: Enable Language Server Globally"
+			],
+			[
+				"disabl",
+				"LSP: Disable Language Server Globally"
+			],
+			[
+				"REstar",
+				"LSP: Restart Server"
+			],
+			[
+				"Remo",
+				"Package Control: Remove Package"
+			],
+			[
+				"Packa",
+				"Package Control: Install Package"
+			],
+			[
+				"prefe",
+				"Preferences: Settings"
+			],
+			[
+				"the",
+				"UI: Customize Theme"
+			],
+			[
+				"them",
+				"UI: Customize Theme"
+			],
+			[
+				"User",
+				"UI: Customize Color Scheme"
+			],
+			[
+				"Package Control: ",
+				"Package Control: Discover Packages"
+			],
+			[
+				"LSP-cl",
+				"Preferences: LSP-clangd Settings"
+			],
+			[
+				"pack",
+				"Install Package Control"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 367.0,
+		"history":
+		[
+			"helo",
+			"cls",
+			"cls()",
+			"clear()",
+			"clear",
+			"view.run_command(\"auto_complete\")",
+			"view.run_command(\"cp_template\")",
+			"view.run_command(\"cp_tempalte\")",
+			"view.run_command(\"show_custom_completion_popup\")",
+			"view.run_command(\"list_scoped_snippets\")",
+			"window.run_command(\"list_all_snippets\")",
+			"view.run_command(\"list_all_snippets\")",
+			"view.run_command(\"cp_template\")",
+			"view.run_command(\"cp_template_command\")",
+			"view.run_command(\"cp_template\")",
+			"view.run_command(\"cp_template_command\")",
+			"view.run_command(\"cp_template\")",
+			"view.run_command(\"cp_template_command\")",
+			"view.run_command(\"insert_date\")",
+			"view.run_command(insert_date)",
+			"view.run_command(cp_template_command)",
+			"view.run_command(cp_template)",
+			"view.run_command(cp_template_command)",
+			"view.run_command(cp)",
+			"view.run_command(cp_template_command)"
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/home/krutarth/.config/sublime-text/Packages",
+		"/home/krutarth/.config/sublime-text/Packages/User",
+		"/home/krutarth/.config/sublime-text/Packages/User/Snippets",
+		"/home/krutarth/.config/sublime-text/Packages/User/Snippets"
+	],
+	"file_history":
+	[
+		"/home/krutarth/.config/sublime-text/Packages/User/Kanagawa.sublime-color-scheme",
+		"/home/krutarth/.config/sublime-text/Packages/User/Snippets/iicpc.sublime-snippet",
+		"/home/krutarth/.config/sublime-text/Packages/User/Snippets/cp.sublime-snippet",
+		"/home/krutarth/.config/sublime-text/Packages/User/cp.py",
+		"/home/krutarth/.config/sublime-text/Packages/User/Snippets/cp.sublime-commands",
+		"/home/krutarth/.config/sublime-text/Packages/User/cp.sublime-commands",
+		"/home/krutarth/courses/concurrent-programming/notes.md",
+		"/home/krutarth/.config/sublime-text/Installed Packages/notes.md",
+		"/home/krutarth/.config/sublime-text/Packages/User/insert_date.sublime-settings",
+		"/home/krutarth/.config/sublime-text/Packages/User/snippet_completions.py",
+		"/home/krutarth/.config/sublime-text/Packages/User/Snippets/cpp.sublime-completions",
+		"/home/krutarth/.config/sublime-text/Packages/C++ Snippets/loops/rangefor.sublime-snippet",
+		"/home/krutarth/.config/sublime-text/Packages/User/clang_format.sublime-settings",
+		"/home/krutarth/.config/sublime-text/Packages/C++ Snippets/loops/dowhileloop.sublime-snippet",
+		"/home/krutarth/.config/sublime-text/Packages/config.sublime-project",
+		"/home/krutarth/.config/sublime-text/Packages/Scripts/snippet_completions.py",
+		"/home/krutarth/.config/sublime-text/Packages/User/Snippets/project_template.sublime-snippet",
+		"/home/krutarth/.config/sublime-text/Packages/User/Snippets/cp.sublime-snippet.xml",
+		"/home/krutarth/.config/sublime-text/Packages/User/Snippets/latex.sublime-completions",
+		"/home/krutarth/.config/sublime-text/Packages/User/Scripts/smart_help.py",
+		"/home/krutarth/.config/sublime-text/Packages/User/smart_help.py",
+		"/home/krutarth/.config/sublime-text/Packages/kp/Snippets/cpp.sublime-completions",
+		"/home/krutarth/.config/sublime-text/Packages/kp/smart_help.py",
+		"/home/krutarth/.config/sublime-text/Packages/User/insert_line_before.sublime-macro",
+		"/home/krutarth/.config/sublime-text/Packages/LSP-json/schemas/sublime-completions.json",
+		"/home/krutarth/.config/sublime-text/Packages/kp/Snippets/latex.sublime-completions",
+		"/home/krutarth/.config/sublime-text/Packages/cp/cp.sublime-snippet",
+		"/home/krutarth/.config/sublime-text/Packages/User/cpp.sublime-completions",
+		"/home/krutarth/.config/sublime-text/Packages/Default/show_scope_name.py",
+		"/home/krutarth/.config/sublime-text/Packages/kp/Snippets/project_template.sublime-snippet",
+		"/home/krutarth/.config/sublime-text/Packages/Go/Go.sublime-completions",
+		"/home/krutarth/.config/sublime-text/Packages/kp/cp/cp.py",
+		"/home/krutarth/.config/sublime-text/Packages/kp/cp/cp.sublime-commands",
+		"/home/krutarth/.config/sublime-text/Packages/kp/Snippets/cpp_template.sublime-snippet",
+		"/home/krutarth/.config/sublime-text/Packages/kp/dependencies.json",
+		"/home/krutarth/.config/sublime-text/Packages/pyrightconfig.json",
+		"/home/krutarth/.config/sublime-text/Packages/kp/Kanagawa.sublime-color-scheme",
+		"/home/krutarth/.config/sublime-text/Packages/kp/Preferences.sublime-settings",
+		"/home/krutarth/.config/sublime-text/Packages/cp/cp.py",
+		"/home/krutarth/projects/cf/b.cpp",
+		"/home/krutarth/.config/sublime-text/Packages/latex/latex_math.sublime-completions",
+		"/home/krutarth/.config/sublime-text/Packages/User/project_template.sublime-snippet",
+		"/home/krutarth/projects/cf/icfp.sublime-project",
+		"/home/krutarth/projects/icfp/icfp/api.py",
+		"/home/krutarth/projects/cf/input",
+		"/home/krutarth/projects/cf/cf.sublime-project",
+		"/home/krutarth/projects/cf/a.cpp",
+		"/home/krutarth/projects/xv6-riscv/xv6-riscv.sublime-project",
+		"/home/krutarth/projects/xv6-riscv/kernel/sysproc.c",
+		"/home/krutarth/.config/sublime-text/Packages/User/cp.sublime-build",
+		"/home/krutarth/projects/xv6-riscv/user/user.h",
+		"/home/krutarth/projects/xv6-riscv/user/usys.pl",
+		"/home/krutarth/projects/xv6-riscv/kernel/sysfile.c",
+		"/home/krutarth/projects/xv6-riscv/kernel/bio.c",
+		"/home/krutarth/projects/xv6-riscv/kernel/exec.c",
+		"/home/krutarth/.config/sublime-text/Packages/InsertDate/Default (Linux).sublime-keymap",
+		"/home/krutarth/projects/xv6-riscv/kernel/console.c",
+		"/home/krutarth/projects/xv6-riscv/kernel/proc.c",
+		"/home/krutarth/projects/xv6-riscv/kernel/vm.c",
+		"/home/krutarth/.config/sublime-text/Packages/User/Preferences.sublime-settings",
+		"/home/krutarth/.config/sublime-text/Packages/Default/Preferences.sublime-settings",
+		"/home/krutarth/.config/sublime-text/Packages/LSP/Default.sublime-keymap",
+		"/home/krutarth/.config/sublime-text/Packages/User/Default (Linux).sublime-keymap",
+		"/home/krutarth/.config/sublime-text/Packages/User/LSP.sublime-settings",
+		"/home/krutarth/.config/sublime-text/Packages/LSP/LSP.sublime-settings",
+		"/home/krutarth/.config/sublime-text/Packages/Default/Default (Linux).sublime-keymap",
+		"/home/krutarth/.config/sublime-text/Packages/Default/comment.py",
+		"/home/krutarth/.config/sublime-text/Packages/Default/profile.py",
+		"/home/krutarth/.config/sublime-text/Packages/Default.sublime-package",
+		"/home/krutarth/.config/sublime-text/Packages/InsertDate/README.md",
+		"/home/krutarth/.config/sublime-text/Packages/C++.sublime-package",
+		"/home/krutarth/projects/xv6-riscv/user/cat.c",
+		"/home/krutarth/.config/sublime-text/Packages/NeoVintageous/Preferences.sublime-settings",
+		"/home/krutarth/.config/sublime-text/Packages/User/LSP-clangd.sublime-settings",
+		"/home/krutarth/.config/sublime-text/Packages/LSP-clangd/LSP-clangd.sublime-settings",
+		"/usr/include/c++/14.2.1/x86_64-pc-linux-gnu/bits/c++config.h",
+		"/home/krutarth/.config/sublime-text/Packages/User/Adaptive.sublime-theme",
+		"/home/krutarth/.config/sublime-text/Packages/Theme - Default/Adaptive.sublime-theme",
+		"/home/krutarth/.config/sublime-text/Packages/User/Monokai.sublime-color-scheme",
+		"/home/krutarth/.config/sublime-text/Packages/Color Scheme - Default/Monokai.sublime-color-scheme",
+		"/home/krutarth/projects/haiku/haiku/src/add-ons/kernel/busses/pci/ecam/ECAMPCIController.h",
+		"/home/krutarth/projects/haiku/haiku/src/add-ons/kernel/busses/pci/vmd/vmd.cpp",
+		"/home/krutarth/projects/haiku/haiku/src/add-ons/kernel/busses/pci/designware/DWPCIController.h",
+		"/home/krutarth/projects/haiku/haiku/build/jam/packages/Haiku",
+		"/home/krutarth/projects/math_puzzle_rl/RL_ValueIter/NaiveQLearning.cpp",
+		"/home/krutarth/testing1",
+		"/home/krutarth/test.cpp",
+		"/home/krutarth/testing"
+	],
+	"find":
+	{
+		"height": 48.0
+	},
+	"find_in_files":
+	{
+		"height": 140.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"CpTemplateCommand",
+			"mapping",
+			"bracket",
+			"markup",
+			"DragonAqu",
+			"}",
+			"Purple",
+			"keyword",
+			"red2",
+			"storage",
+			"static",
+			"WaveRed",
+			"keyword",
+			"cast",
+			"casst",
+			"keyword.operator",
+			"keyword.",
+			"WaveRed",
+			"keyword",
+			"label",
+			"entity.name.section",
+			"entity.name",
+			"constant",
+			"wavered",
+			"for",
+			"class",
+			"function",
+			"variable.la",
+			"class",
+			"strip",
+			"content",
+			"snippets"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "User/Kanagawa.sublime-color-scheme",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 26648,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								227,
+								227
+							]
+						],
+						"settings":
+						{
+							"auto_complete_triggers":
+							[
+								{
+									"characters": "<",
+									"selector": "text.html, text.xml"
+								},
+								{
+									"rhs_empty": true,
+									"selector": "punctuation.accessor"
+								},
+								{
+									"characters": ".",
+									"selector": "text.tex.latex"
+								},
+								{
+									"characters": "\\",
+									"selector": "text.tex.latex"
+								},
+								{
+									"selector": "- comment - punctuation.separator - punctuation.definition.string.end - constant.character.escape - invalid.illegal - punctuation.section.mapping - punctuation.section.sequence",
+									"server": "LSP-json"
+								}
+							],
+							"lsp_active": true,
+							"lsp_uri": "file:///home/krutarth/.config/sublime-text/Packages/User/Kanagawa.sublime-color-scheme",
+							"show_definitions": false,
+							"syntax": "Packages/JSON/JSON.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "User/Snippets/cp.sublime-snippet",
+					"selected": true,
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 2611,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								1673,
+								1673
+							]
+						],
+						"settings":
+						{
+							"auto_complete_triggers":
+							[
+								{
+									"characters": "<",
+									"selector": "text.html, text.xml"
+								},
+								{
+									"rhs_empty": true,
+									"selector": "punctuation.accessor"
+								},
+								{
+									"characters": ".",
+									"selector": "text.tex.latex"
+								},
+								{
+									"characters": "\\",
+									"selector": "text.tex.latex"
+								}
+							],
+							"lsp_active": true,
+							"lsp_uri": "file:///home/krutarth/.config/sublime-text/Packages/User/Snippets/cp.sublime-snippet",
+							"syntax": "Packages/XML/XML.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 666.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"stack_multiselect": false,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 48.0
+	},
+	"input":
+	{
+		"height": 52.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.LSP Log Panel":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.SublimeLinter":
+	{
+		"height": 0.0
+	},
+	"output.diagnostics":
+	{
+		"height": 204.0,
+		"history":
+		[
+		]
+	},
+	"output.exec":
+	{
+		"height": 278.0,
+		"history":
+		[
+		]
+	},
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.latextools":
+	{
+		"height": 302.0
+	},
+	"output.mdpopups":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.mdpopups-dummy":
+	{
+		"height": 0.0
+	},
+	"pinned_build_system": "",
+	"project": "config.sublime-project",
+	"replace":
+	{
+		"height": 92.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"cp",
+				"Snippets/cp.sublime-snippet"
+			],
+			[
+				"kana",
+				"User/Kanagawa.sublime-color-scheme"
+			],
+			[
+				"cp.py",
+				"User/cp.py"
+			],
+			[
+				"inser",
+				"User/insert_date.sublime-settings"
+			],
+			[
+				"dep",
+				"kp/dependencies.json"
+			],
+			[
+				"proj",
+				"Packages/config.sublime-project"
+			],
+			[
+				"cp.",
+				"kp/cp/cp.py"
+			],
+			[
+				"inpu",
+				"input"
+			],
+			[
+				"b",
+				"~/projects/cf/b.cpp"
+			],
+			[
+				"b.cpp",
+				"b.cpp"
+			],
+			[
+				"input",
+				"input"
+			],
+			[
+				"sys",
+				"kernel/sysproc.c"
+			],
+			[
+				"syspro",
+				"kernel/sysproc.c"
+			],
+			[
+				"syspr",
+				"kernel/sysproc.c"
+			],
+			[
+				"sysfile",
+				"kernel/sysfile.c"
+			],
+			[
+				"bio",
+				"kernel/bio.c"
+			],
+			[
+				"consol",
+				"kernel/console.c"
+			],
+			[
+				"exe.c",
+				"kernel/exec.c"
+			],
+			[
+				"vm",
+				"kernel/vm.c"
+			],
+			[
+				"vm.c",
+				"kernel/vm.c"
+			],
+			[
+				"a.cpp",
+				"a.cpp"
+			],
+			[
+				"src/add-ons/kernel/vmd",
+				"src/add-ons/kernel/busses/pci/vmd/vmd.cpp"
+			]
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 500.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"",
+				"~/cf/cf.sublime-project"
+			],
+			[
+				"cf",
+				"~/cf/cf.sublime-project"
+			],
+			[
+				"aoc",
+				"~/projects/aoc2025/aoc2025.sublime-project"
+			]
+		],
+		"width": 380.0
+	},
+	"select_symbol":
+	{
+		"height": 298.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 592.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+		"lsp_show_inlay_hints": false
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 287.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}

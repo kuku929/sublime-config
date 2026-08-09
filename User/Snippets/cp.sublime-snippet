@@ -5,19 +5,48 @@
 * FILE NAME	:    $TM_FILENAME
 * DATE		:   ${DATE: <1970-01-01 00:00>}
 */
-#include "algos.hpp"
+${1: 
+#include <algorithm>
+#include <functional>
+#include <ostream>
+#include <iostream>
+#include <cassert>
+#include <cmath>
+#include <type_traits> //for is_iterable etc
+#include <vector>
+#include <stack>
+#include <queue>
+#include <map>
+#include <set>
+#include <unordered_map>
+#include <unordered_set>
+#include <climits> //for INT_MAX
+#include <numeric> //for gcd
+#include <iterator>
+#include <iomanip>
+};
 const long long int MOD = 1e9 + 7;
-// using namespace std;
-// using namespace algos;
 using u32 = unsigned int;
 using u64 = unsigned long long;
 using i64 = long long;
+template<typename T> concept ElementIterable = requires(T x) { x.begin(); x.end(); };
+template<typename T> struct is_iterable: std::bool_constant<ElementIterable<T>> {};
+template <typename T> constexpr bool is_iterable_v = is_iterable<T>::value;
+template<typename A, typename B> std::ostream& operator<<(std::ostream &os, const std::pair<A, B> &p) { return os << '(' << p.first << ", " << p.second << ')'; }
+template<ElementIterable T> void print(const T& c);
+template<typename T> void print(const T& c) { std::cout << c << ' '; }
+template<typename A, typename B> void print(const std::pair<A, B> &p) { std::cout << '('; print(p.first); std::cout << ", "; print(p.second); std::cout << ')'; }
+template<ElementIterable T> void print(const T& c){ for(const auto &e : c){ print(e); } std::cout << '\n'; }
 int dx[4] = { 1, 0, -1, 0 }, dy[4] = { 0, 1, 0, -1 };
+int log2_floor(unsigned long long i) { return i ? __builtin_clzll(1) - __builtin_clzll(i) : -1; }
+i64 bin_exp(i64 a, i64 b, i64 mod) { return b ? ({i64 c = bin_exp(a, b / 2, mod);(((b % 2 ? a : 1) * c) % mod * c) % mod;}) : 1ll; };
+template <typename T> T sub(T a, T b, long long m) { return ((a - b) % m + m) % m; }
+long long int mod_inv(long long a, long long mod) { return bin_exp(a, mod - 2, mod); }
 
 
 void solve()
 {
-    $0    
+    $0
     return;
 }
 
@@ -27,10 +56,9 @@ int main()
     std::ios_base::sync_with_stdio(false);
     // for interactive questions remove the tie!
     std::cin.tie(NULL);
-    int t;std::cin >> t;
-    while(t-- > 0){
+    int t; std::cin >> t;
+    while(t -- > 0)
         solve();
-    }
     return 0;
 }
 ]]></content>

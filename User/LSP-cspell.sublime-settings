@@ -1,0 +1,19 @@
+// Settings in here override those in "LSP-cspell/LSP-cspell.sublime-settings"
+
+{
+	"settings" : {
+        "cSpell.diagnosticLevel": "Hint",
+        "cSpell.enabledLanguageIds": [
+            "javascript",
+            "javascriptreact",
+            "json",
+            "latex",
+            "markdown",
+            "restructuredtext",
+            "xml",
+            "yaml"
+        ],	
+    },
+    "selector": "source.dosbatch |  source.clojure | source.cs | source.cake | source.css | source.dart | source.diff | source.dockerfile | source.elixir | source.erlang | source.fsharp | text.git-commit | source.gomod | source.graphql | source.haskell | text.html.basic | source.ini | source.jsx | source.js.react | source.js | source.tsx | source.ts | source.json | source.julia | text.tex.latex | source.less | source.lua | source.makefile | text.html.markdown | source.perl | text.html.twig | text.blade | embedding.php | text.plain | source.powershell | source.r | source.ruby | source.rust | source.scala | source.scss | source.sql | source.swift | text.html.vue | text.xml | text.html.svelte | source.yml | source.yaml"
+}
+

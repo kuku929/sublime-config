@@ -1,5 +1,6 @@
 // Settings in here override those in "LaTeXTools/LaTeXTools.sublime-settings"
 {
 	"command_completion": "always",
-	"viewer": "zathura"
+	"viewer": "zathura",
+	"use_biblatex": true
 }

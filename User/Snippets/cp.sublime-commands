@@ -1,3 +1,5 @@
 [
     { "caption": "cptime", "command": "cp_template"},
+    { "caption": "iicpc", "command": "iicpc_template"},
+    { "caption": "cptime C++23", "command": "cp23_template"},
 ]
